@@ -237,11 +237,8 @@ const UploadPage = () => {
       return false;
     }
 
-    if (files.length > 0 && config.language === LanguageType.Auto) {
-      trackUploadValidationFailure("language_auto_with_documents");
-      notify.warning("Language required", "Please choose a language before processing uploaded documents.");
-      return false;
-    }
+    // "Auto" is fine with documents: text extraction falls back to English
+    // and outline/slide generation auto-detects the language from content.
 
     if (!config.prompt.trim() && files.length === 0) {
       trackUploadValidationFailure("prompt_or_document_missing");

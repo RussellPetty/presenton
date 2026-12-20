@@ -174,12 +174,14 @@ const LanguageSelect: React.FC<{
                 name="language"
                 data-testid="language-select"
                 aria-expanded={open}
-                className="w-[125px] flex items-center gap-2 overflow-hidden  font-syne font-semibold  text-[#191919] h-10 rounded-full px-3.5 ring-1 ring-inset ring-slate-200 shadow-sm"
+                aria-label={`Language: ${value || "not selected"}`}
+                title="Presentation language"
+                className="w-[170px] flex items-center gap-2 overflow-hidden  font-syne font-semibold  text-[#191919] h-10 rounded-full px-3.5 ring-1 ring-inset ring-slate-200 shadow-sm"
             >
-                <Languages className="w-3.5 h-3.5" />
-                <span className="w-[40px] text-left">
+                <Languages className="w-3.5 h-3.5 shrink-0" />
+                <span className="flex-1 min-w-0 text-left">
                     <span className="text-xs font-medium truncate block">
-                        {value || "Select language"}
+                        {value ? `Language: ${value}` : "Select language"}
                     </span>
                 </span>
                 <ChevronUp className="ml-2 h-4 w-4 shrink-0" />
