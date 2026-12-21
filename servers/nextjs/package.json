@@ -87,7 +87,8 @@
     "typescript": "^5"
   },
   "overrides": {
-    "brace-expansion": "2.0.2"
+    "brace-expansion": "2.0.2",
+    "rrweb-snapshot": "2.0.0"
   },
   "peerDependencies": {
     "zod": "^4.0.5"
