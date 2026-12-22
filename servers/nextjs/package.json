@@ -88,7 +88,8 @@
   },
   "overrides": {
     "brace-expansion": "2.0.2",
-    "rrweb-snapshot": "2.0.0"
+    "rrweb-snapshot": "2.0.0",
+    "postcss-selector-parser": "6.1.6"
   },
   "peerDependencies": {
     "zod": "^4.0.5"
