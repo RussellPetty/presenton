@@ -2,7 +2,7 @@ import asyncio
 from typing import Awaitable, Callable, Optional
 
 from fastapi import HTTPException
-from llmai import get_client
+from utils.llm_fallback import get_client
 from llmai.shared import ImageContentPart, SystemMessage, TextResponse, UserMessage
 
 from enums.llm_provider import LLMProvider

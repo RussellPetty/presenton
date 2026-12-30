@@ -434,7 +434,8 @@ class ChatTools:
         # Run an isolated, Google-grounded generation (no function tools) so the
         # built-in search tool never has to coexist with our function tools in the
         # same request — Gemini does not reliably allow that combination.
-        from llmai import WebSearchTool, get_client
+        from llmai import WebSearchTool
+        from utils.llm_fallback import get_client
         from llmai.shared import SystemMessage, UserMessage
         from utils.llm_config import get_llm_config
         from utils.llm_provider import get_model
